@@ -1,6 +1,6 @@
 
  A-NET SIXEL-TV 9000 — YouTube BBS Door
-
+--------------------------------------------------------------
 
 A BBS door that streams YouTube video to SyncTERM users as
 sixel graphics inside an ANSI CRT-TV frame, with out-of-band
