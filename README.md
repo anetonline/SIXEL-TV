@@ -10,6 +10,11 @@ This distribution contains six archives.  Pick the one that
 matches where you'll run the door.
 
 --------------------------------------------------------------
+ALL versions can be downloaded here:
+--------------------------------------------------------------
+https://a-net-online.lol/sixel-tv/index.html
+
+--------------------------------------------------------------
  WHICH ARCHIVE DO I WANT?
 --------------------------------------------------------------
 
