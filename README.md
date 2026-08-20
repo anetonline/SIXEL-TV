@@ -1,5 +1,6 @@
+<img width="1104" height="858" alt="image" src="https://github.com/user-attachments/assets/1aa88494-8aaa-4890-bf49-31f8e711a7d0" />
 
- A-NET SIXEL-TV 9000 — YouTube BBS Door
+ ANet SIXEL-TV v2.0 — YouTube BBS Door
 --------------------------------------------------------------
 
 A BBS door that streams YouTube video to SyncTERM users as
