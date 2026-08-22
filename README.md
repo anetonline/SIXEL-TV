@@ -7,7 +7,7 @@ A BBS door that streams YouTube video to SyncTERM users as JXL
 or sixel graphics inside an ANSI CRT-TV frame, and audio inside
 Syncterm 1.10.
 
-This distribution contains six archives.  Pick the one that
+This distribution contains five archives.  Pick the one that
 matches where you'll run the door.
 
 --------------------------------------------------------------
