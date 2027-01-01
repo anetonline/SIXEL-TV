@@ -1,0 +1,10 @@
+SixelDoor v2.1 - YouTube on your BBS!
+Streams YouTube video+audio into a retro
+CRT-TV drawn in ANSI/sixel graphics art.
+Synced sound on SyncTERM 1.10+, browser
+link for others. Runs on OpenDoors 6.5.0
+Requires SyncTERM (sixel-capable client).
+------------------------------------------
+Build: WIN 7/8/10/11 compat, 64-bit
+Needs: yt-dlp.exe + ffmpeg.exe + Deno
+See README.md for full setup steps.
