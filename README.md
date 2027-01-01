@@ -1,5 +1,9 @@
 # sixeldoor
 
+<img width="1314" height="888" alt="image" src="https://github.com/user-attachments/assets/e9bbcc52-f74c-4c0b-be64-c676f37d9aeb" />
+
+
+
 A BBS door that streams YouTube video into a retro CRT-TV drawn with ANSI art.
 Video frames render as sixel graphics inside the TV's screen. On SyncTERM
 1.10+, real synced audio plays through the terminal's own mixer — no browser
